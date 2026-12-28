@@ -1,14 +1,49 @@
-# Tugas-Pertemuan-9
+# Tugas Pertemuan 9 — Pengenalan Server-Side Scripting dengan PHP
 
-Server Side Scripting adalah teknologi yang digunakan dalam pengembangan web untuk memproses dan menghasilkan konten dinamis di sisi server. Dalam pengertian sederhana, Server Side Scripting adalah metode pemrograman yang memungkinkan server web untuk menjalankan kode yang dijalankan di sisi server dan menghasilkan halaman web yang dapat diakses oleh pengguna.
-Server Side Scripting bekerja dengan mengirimkan permintaan dari klien ke server web. Server kemudian menjalankan skrip yang terletak di sisi server untuk memproses permintaan tersebut. Skrip ini bisa ditulis dalam berbagai bahasa pemrograman seperti PHP, Python, Ruby, dan sebagainya. Setelah skrip dieksekusi, server menghasilkan halaman web yang dikirimkan kembali ke klien untuk ditampilkan.
+Latihan dasar **Server-Side Scripting** menggunakan **PHP** untuk mendeklarasikan variabel di sisi server dan merender konten dinamis ke dalam dokumen HTML.
 
-Berikut adalah langkah-langkah dasar tentang bagaimana server-side scripting bekerja:
+## Ringkasan Konsep
 
-1. Permintaan Pengguna: Pengguna mengirim permintaan ke server, biasanya melalui URL yang dimasukkan di browser atau melalui tindakan seperti mengklik tombol.
+*Server-Side Scripting* adalah mekanisme pemrograman web di mana kode dijalankan pada server web (seperti PHP, Python, atau Node.js) sebelum hasilnya dikirim ke browser pengguna dalam bentuk HTML, JSON, atau format respons lainnya.
 
-2. Pemrosesan di Server: Server menerima permintaan dan menjalankan kode script server-side (seperti PHP, Python, atau Node.js) untuk memproses permintaan tersebut. Script ini mungkin berinteraksi dengan basis data, memanipulasi data, atau menjalankan logika aplikasi.
+### Alur Kerja Singkat
+1. **Permintaan Pengguna:** Browser mengirim request HTTP ke server web.
+2. **Pemrosesan di Server:** Interpreter PHP mengeksekusi blok `<?php ... ?>` di sisi server.
+3. **Menghasilkan Respons:** Server menyusun dokumen HTML akhir dengan nilai variabel yang telah diproses.
+4. **Pengiriman ke Browser:** Browser menerima dan menampilkan HTML murni tanpa memperlihatkan kode sumber PHP.
 
-3. Menghasilkan Respon: Setelah memproses permintaan, server menghasilkan respon yang biasanya dalam bentuk HTML, tetapi juga bisa dalam bentuk data JSON, XML, atau format lainnya.
+## Struktur Repositori
 
-4. Mengirim Respon ke Pengguna: Respon yang dihasilkan dikirim kembali ke browser pengguna, di mana itu ditampilkan sebagai halaman web.
+```text
+.
+├── Index.php                                # Contoh skrip PHP untuk merender data variabel ke HTML
+├── README.md                                # Ringkasan materi & panduan menjalankan
+├── .gitignore                               # Daftar pengecualian file lokal
+└── docs/
+    └── PANDUAN_SERVER_SIDE_SCRIPTING.md     # Penjelasan rinci kode, konsep, & praktik terbaik PHP
+```
+
+## Cara Menjalankan Secara Lokal
+
+### Opsi 1 — PHP Built-in Server
+
+```bash
+git clone https://github.com/Lantip1412/Tugas-Pertemuan-9.git
+cd Tugas-Pertemuan-9
+php -S localhost:8000
+```
+
+Buka `http://localhost:8000/Index.php` di browser.
+
+### Opsi 2 — XAMPP / Laragon
+
+1. Salin folder ke `htdocs/Tugas-Pertemuan-9` (XAMPP) atau `www/Tugas-Pertemuan-9` (Laragon).
+2. Jalankan layanan **Apache**, lalu buka `http://localhost/Tugas-Pertemuan-9/Index.php`.
+
+## Catatan Privasi
+
+Nilai variabel `$nama`, `$Kelas`, dan `$Nim` pada `Index.php` menggunakan **data dummy/placeholder** agar tidak mengekspos data pribadi di repositori publik.
+
+## Dokumentasi Tambahan
+
+Penjelasan rinci cara kerja skrip dan rekomendasi penulisan HTML/PHP yang rapi tersedia di [`docs/PANDUAN_SERVER_SIDE_SCRIPTING.md`](docs/PANDUAN_SERVER_SIDE_SCRIPTING.md).
