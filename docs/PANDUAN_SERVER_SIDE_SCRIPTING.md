@@ -1,4 +1,4 @@
-# Panduan Server-Side Scripting — Tugas Pertemuan 9
+# Panduan Server-Side Scripting dengan PHP
 
 Dokumen ini menjelaskan anatomi kode pada [`Index.php`](../Index.php) serta praktik terbaik penulisan PHP dasar.
 

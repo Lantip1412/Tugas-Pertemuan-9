@@ -1,4 +1,4 @@
-# Tugas Pertemuan 9 — Pengenalan Server-Side Scripting dengan PHP
+# PHP Dasar — Pengenalan Server-Side Scripting
 
 Latihan dasar **Server-Side Scripting** menggunakan **PHP** untuk mendeklarasikan variabel di sisi server dan merender konten dinamis ke dalam dokumen HTML.
 
@@ -28,8 +28,8 @@ Latihan dasar **Server-Side Scripting** menggunakan **PHP** untuk mendeklarasika
 ### Opsi 1 — PHP Built-in Server
 
 ```bash
-git clone https://github.com/Lantip1412/Tugas-Pertemuan-9.git
-cd Tugas-Pertemuan-9
+git clone https://github.com/Lantip1412/php-dasar-server-side-scripting.git
+cd php-dasar-server-side-scripting
 php -S localhost:8000
 ```
 
@@ -37,8 +37,8 @@ Buka `http://localhost:8000/Index.php` di browser.
 
 ### Opsi 2 — XAMPP / Laragon
 
-1. Salin folder ke `htdocs/Tugas-Pertemuan-9` (XAMPP) atau `www/Tugas-Pertemuan-9` (Laragon).
-2. Jalankan layanan **Apache**, lalu buka `http://localhost/Tugas-Pertemuan-9/Index.php`.
+1. Salin folder ke `htdocs/php-dasar-server-side-scripting` (XAMPP) atau `www/php-dasar-server-side-scripting` (Laragon).
+2. Jalankan layanan **Apache**, lalu buka `http://localhost/php-dasar-server-side-scripting/Index.php`.
 
 ## Catatan Privasi
 
